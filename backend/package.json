@@ -1,0 +1,17 @@
+{
+  "name": "geopulse-backend",
+  "version": "1.0.0",
+  "description": "GeoPulse Chennai Urban Flood Intelligence Backend (Node.js + Express + NavIC)",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.46.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1"
+  }
+}

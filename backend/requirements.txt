@@ -1,0 +1,10 @@
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+pydantic>=2.9.0
+python-multipart>=0.0.12
+pillow>=11.0.0
+numpy>=2.1.0
+# Optional CV / Edge / Geospatial runtime packages for production model inference:
+# ultralytics>=8.3.0
+# onnxruntime>=1.20.0
+# rasterio>=1.4.0
